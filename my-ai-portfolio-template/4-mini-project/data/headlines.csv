@@ -1,0 +1,122 @@
+headline_id,published_at,source,headline,snippet
+1,2026-12-01,Civic Desk,Parliament committee reviews education policy,A committee examined proposed changes to schools and universities.
+2,2026-12-02,Public Affairs News,Election officials begin voter awareness drive,Officials launched a campaign about voter registration.
+3,2026-12-03,National Bulletin,City council discusses infrastructure budget,Council members reviewed public infrastructure spending.
+4,2026-12-04,City Report,State assembly debates administration rules,Lawmakers discussed proposed administrative changes.
+5,2026-12-05,Civic Desk,Public consultation opens on transport policy,Residents can submit feedback on the proposed policy.
+6,2026-12-06,Business Daily,Stock markets close higher after gains,Major market indices recorded gains across sectors.
+7,2026-12-07,Finance Desk,Small businesses report increased online sales,A survey found higher online orders among businesses.
+8,2026-12-08,Industry News,Retail company announces expansion,The company plans to open stores in new cities.
+9,2026-12-09,Market Wire,Central bank releases economic bulletin,The bulletin summarises recent economic indicators.
+10,2026-12-10,Business Daily,Manufacturing firm reports revenue growth,The company reported higher quarterly revenue.
+11,2026-12-11,Innovation News,Researchers introduce battery management system,The system improves rechargeable battery monitoring.
+12,2026-12-12,Science Tech,Technology company unveils laptop range,The new range includes updated hardware features.
+13,2026-12-13,Tech Desk,University develops AI traffic monitoring tool,The prototype analyses traffic images.
+14,2026-12-14,Digital Journal,Cybersecurity group shares password guidance,The guidance recommends stronger authentication.
+15,2026-12-15,Innovation News,Mobile app update adds accessibility features,The update includes improved accessibility options.
+16,2026-12-01,National Sports,National team wins opening tournament match,The team began the tournament with a victory.
+17,2026-12-02,Sports Desk,Athlete sets national athletics record,The performance established a new national mark.
+18,2026-12-03,Match Report,League announces upcoming season schedule,Organisers published match dates and venues.
+19,2026-12-04,Arena News,Young players selected for cricket camp,The selection includes players from several districts.
+20,2026-12-05,National Sports,Club confirms appointment of head coach,The club announced its new coaching appointment.
+21,2026-12-06,Science Desk,Scientists publish coastal biodiversity study,The study documents species observed along the coast.
+22,2026-12-07,Research Bulletin,Research team tests water quality sensor,The prototype measures selected water indicators.
+23,2026-12-08,Discovery News,Astronomers release star system observations,The observations provide additional astronomical data.
+24,2026-12-09,Campus Journal,Study examines urban trees and temperatures,Researchers compared tree cover with temperatures.
+25,2026-12-10,Science Desk,Laboratory reports recyclable packaging progress,The material is being evaluated for recycling.
+26,2026-12-11,Arts Bulletin,Film festival announces selection list,Organisers released the selected films.
+27,2026-12-12,Screen News,Music label announces album release date,The label confirmed the planned release date.
+28,2026-12-13,Entertainment Daily,Streaming service adds regional programmes,The catalogue includes regional-language titles.
+29,2026-12-14,Culture Desk,Theatre group schedules new production,The group announced dates for its production.
+30,2026-12-15,Arts Bulletin,Animation studio shares upcoming series details,The studio released introductory series information.
+31,2026-12-01,Civic Desk,Parliament committee reviews education policy update,A committee examined proposed changes to education.
+32,2026-12-02,Public Affairs News,Election officials begin voter awareness campaign,Officials launched a voter registration campaign.
+33,2026-12-03,National Bulletin,City council reviews infrastructure spending,Council members discussed public facility spending.
+34,2026-12-04,City Report,State assembly discusses administration reforms,Lawmakers considered proposed administrative updates.
+35,2026-12-05,Civic Desk,Transport policy consultation invites public feedback,Residents can submit comments on transport plans.
+36,2026-12-06,Business Daily,Stock markets record broad gains,Major indices finished the session higher.
+37,2026-12-07,Finance Desk,Online sales increase among small businesses,A survey reported growth in online orders.
+38,2026-12-08,Industry News,Retail company plans stores in new cities,The company announced a planned expansion.
+39,2026-12-09,Market Wire,Central bank publishes latest economic report,The report covers recent financial indicators.
+40,2026-12-10,Business Daily,Manufacturing company reports quarterly growth,The company reported increased quarterly revenue.
+41,2026-12-11,Innovation News,New system monitors rechargeable batteries,Researchers introduced a battery monitoring system.
+42,2026-12-12,Science Tech,Updated laptop range unveiled by technology firm,The range features refreshed hardware.
+43,2026-12-13,Tech Desk,AI prototype monitors road traffic,The university prototype analyses traffic images.
+44,2026-12-14,Digital Journal,New guidance focuses on password security,The guidance recommends stronger authentication.
+45,2026-12-15,Innovation News,App update introduces accessibility options,The update adds features for app accessibility.
+46,2026-12-01,National Sports,Team secures victory in tournament opener,The national team won its opening match.
+47,2026-12-02,Sports Desk,Athlete achieves new national record,The athlete established a new athletics mark.
+48,2026-12-03,Match Report,Upcoming league season schedule released,Organisers published dates and venues.
+49,2026-12-04,Arena News,Regional cricket camp selects young players,Players from several districts were selected.
+50,2026-12-05,National Sports,Club announces new head coach,The club confirmed its coaching appointment.
+51,2026-12-06,Science Desk,Coastal biodiversity research findings published,Researchers documented species along coastal areas.
+52,2026-12-07,Research Bulletin,Low-cost water sensor undergoes testing,The device measures selected water quality indicators.
+53,2026-12-08,Discovery News,New observations released about distant star system,Astronomers published additional observations.
+54,2026-12-09,Campus Journal,Researchers study urban tree cover,The study compares tree cover and temperatures.
+55,2026-12-10,Science Desk,Recyclable packaging material enters evaluation,The laboratory is evaluating the material.
+56,2026-12-11,Arts Bulletin,Film festival publishes selected films,Organisers announced the official selection.
+57,2026-12-12,Screen News,New album release date confirmed,The music label announced its release schedule.
+58,2026-12-13,Entertainment Daily,Regional programmes added to streaming catalogue,The service updated its programme catalogue.
+59,2026-12-14,Culture Desk,Theatre production dates announced,The theatre group published its schedule.
+60,2026-12-15,Arts Bulletin,Animation studio introduces upcoming series,The studio shared details about its new series.
+61,2026-12-01,Civic Desk,Education policy review continues in parliament,The committee continued examining proposed changes.
+62,2026-12-02,Public Affairs News,Voter registration awareness campaign begins,Officials began informing residents about registration.
+63,2026-12-03,National Bulletin,Infrastructure budget reviewed by city council,The council reviewed proposed spending plans.
+64,2026-12-04,City Report,Lawmakers discuss local administration rules,The assembly discussed administrative procedures.
+65,2026-12-05,Civic Desk,Residents invited to comment on transport policy,Public feedback is being accepted on the proposal.
+66,2026-12-06,Business Daily,Market indices finish trading session higher,Several market sectors recorded gains.
+67,2026-12-07,Finance Desk,Small firms report growth in digital orders,The survey found an increase in online sales.
+68,2026-12-08,Industry News,Retail expansion plan covers additional cities,The company plans to establish more stores.
+69,2026-12-09,Market Wire,Economic bulletin released by central bank,The bulletin summarises financial indicators.
+70,2026-12-10,Business Daily,Quarterly revenue rises at manufacturing firm,The company reported revenue growth.
+71,2026-12-11,Innovation News,Battery monitoring system introduced by researchers,The system is designed for rechargeable batteries.
+72,2026-12-12,Science Tech,Technology firm presents updated laptop models,The company announced refreshed laptop models.
+73,2026-12-13,Tech Desk,University team presents AI traffic prototype,The prototype processes road traffic images.
+74,2026-12-14,Digital Journal,Password safety recommendations published,The guidance discusses authentication practices.
+75,2026-12-15,Innovation News,Accessibility features included in mobile app update,The latest version includes accessibility options.
+76,2026-12-01,National Sports,National team starts tournament with a win,The team secured victory in its first match.
+77,2026-12-02,Sports Desk,National athletics record set at competition,The athlete recorded a new national mark.
+78,2026-12-03,Match Report,League organisers publish season fixtures,The schedule includes match dates and venues.
+79,2026-12-04,Arena News,Cricket camp announces selected young players,The list includes players from different districts.
+80,2026-12-05,National Sports,Head coach appointment confirmed by club,The club announced its new coach.
+81,2026-12-06,Science Desk,Coastal study records local biodiversity,The research documents observed coastal species.
+82,2026-12-07,Research Bulletin,Water quality sensor tested by researchers,The prototype measures water indicators.
+83,2026-12-08,Discovery News,Star system observations published by astronomers,The data adds to existing observations.
+84,2026-12-09,Campus Journal,Urban tree cover linked with temperature study,Researchers compared local tree cover and temperatures.
+85,2026-12-10,Science Desk,Recyclable packaging material studied in laboratory,The material is undergoing evaluation.
+86,2026-12-11,Arts Bulletin,Film festival releases official film selection,The organisers published the selected titles.
+87,2026-12-12,Screen News,Music label confirms upcoming album date,The album release date was announced.
+88,2026-12-13,Entertainment Daily,Streaming catalogue receives regional content,Several regional programmes were added.
+89,2026-12-14,Culture Desk,Theatre group announces production schedule,The group released its upcoming dates.
+90,2026-12-15,Arts Bulletin,Upcoming animated series introduced by studio,The studio shared introductory information.
+91,2026-12-01,Civic Desk,Committee examines proposed school policy changes,The committee reviewed education proposals.
+92,2026-12-02,Public Affairs News,Officials launch voter registration information drive,The campaign explains registration procedures.
+93,2026-12-03,National Bulletin,City council reviews public works budget,Members discussed infrastructure proposals.
+94,2026-12-04,City Report,Assembly considers local administration changes,Lawmakers discussed proposed rule changes.
+95,2026-12-05,Civic Desk,Public feedback invited for transport proposal,Residents can provide comments on the policy.
+96,2026-12-06,Business Daily,Markets close with gains across several sectors,Major indices ended higher.
+97,2026-12-07,Finance Desk,Small businesses see higher online orders,The survey reported increased digital sales.
+98,2026-12-08,Industry News,Retail company reveals expansion plans,Additional stores are planned in new cities.
+99,2026-12-09,Market Wire,Central bank issues economic update,The update summarises recent economic indicators.
+100,2026-12-10,Business Daily,Manufacturer records higher quarterly revenue,The company reported an increase in revenue.
+101,2026-12-11,Innovation News,Researchers develop battery monitoring technology,The system monitors rechargeable battery performance.
+102,2026-12-12,Science Tech,New laptop models presented by technology company,The updated range includes hardware changes.
+103,2026-12-13,Tech Desk,AI traffic monitoring prototype developed at university,The tool analyses traffic images.
+104,2026-12-14,Digital Journal,Cybersecurity group releases password safety advice,The advice focuses on stronger authentication.
+105,2026-12-15,Innovation News,Mobile application receives accessibility update,The update adds accessibility improvements.
+106,2026-12-01,National Sports,Team wins first match of tournament,The team opened its tournament campaign with victory.
+107,2026-12-02,Sports Desk,Athlete records national best at athletics event,The performance set a new national record.
+108,2026-12-03,Match Report,League season dates and venues announced,Organisers released the upcoming schedule.
+109,2026-12-04,Arena News,Young cricketers chosen for regional training camp,The selected players represent several districts.
+110,2026-12-05,National Sports,Club names its new head coach,The appointment was confirmed by the club.
+111,2026-12-06,Science Desk,Coastal biodiversity study releases research results,The study records species from coastal locations.
+112,2026-12-07,Research Bulletin,Researchers evaluate low-cost water sensor,The prototype measures selected water indicators.
+113,2026-12-08,Discovery News,Astronomers share new star system observations,The observations provide additional scientific data.
+114,2026-12-09,Campus Journal,Study compares urban greenery and temperatures,Researchers examined tree cover and temperature data.
+115,2026-12-10,Science Desk,Laboratory evaluates recyclable packaging material,The material is being assessed for recycling.
+116,2026-12-11,Arts Bulletin,Film festival announces selected productions,The organisers released the official film list.
+117,2026-12-12,Screen News,Album release schedule announced by music label,The label confirmed the planned date.
+118,2026-12-13,Entertainment Daily,Regional-language shows added to streaming service,The catalogue now includes additional programmes.
+119,2026-12-14,Culture Desk,New theatre production receives scheduled dates,The group announced its production schedule.
+120,2026-12-15,Arts Bulletin,Animation studio shares details of new series,The studio released information about the upcoming series.
+111,2026-12-06,Science Desk,Coastal biodiversity study releases research results,The study records species from coastal locations.
