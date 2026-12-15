@@ -1,1 +1,2 @@
-# my-ai-portfolio
+## Name : Tarun Rathna Raj
+## Department : IT
